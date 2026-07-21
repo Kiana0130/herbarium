@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanaman</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+<h1>Herbarium Tanaman</h1>
+
+<p>Scan QR untuk mengetahui informasi tanaman.</p>
+
+<div class="top-bar">
+
+<input
+id="search"
+type="text"
+placeholder="Cari tanaman...">
+
+<button id="darkMode"> Dark Mode</button>
+
+</div>
+
+<div class="filter">
+
+<button class="active" data-filter="Semua">Semua</button>
+<button data-filter="Pohon">Pohon</button>
+<button data-filter="Hias">Hias</button>
+<button data-filter="Obat">Obat</button>
+<button data-filter="Rempah">Rempah</button>
+
+</div>
+
+</header>
+
+<main>
+
+<div id="plantContainer" class="grid">
+
+</div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

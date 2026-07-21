@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Generate QR Tanaman</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+
+    background:#f4f7f3;
+    padding:40px;
+
+}
+
+h1{
+
+    text-align:center;
+    margin-bottom:30px;
+
+}
+
+.grid{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+
+}
+
+.card{
+
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+.card h2{
+
+    margin-top:15px;
+    font-size:22px;
+
+}
+
+.card p{
+
+    color:#2e7d32;
+    margin-bottom:15px;
+
+}
+
+button{
+
+    margin-top:15px;
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    background:#1b5e20;
+
+}
+
+canvas{
+
+    margin:auto;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🌿 Generator QR Tanaman</h1>
+
+<div class="grid" id="container">
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script>
+
+const BASE_URL = "http://127.0.0.1:5500";
+// nanti ganti menjadi
+// https://username.github.io/herbarium
+
+fetch("data.json")
+.then(res=>res.json())
+.then(data=>{
+
+    const container=document.getElementById("container");
+
+    data.forEach(item=>{
+
+        const card=document.createElement("div");
+
+        card.className="card";
+
+        card.innerHTML=`
+
+            <div id="qr-${item.id}"></div>
+
+            <h2>${item.nama}</h2>
+
+            <p>${item.latin}</p>
+
+            <button onclick="downloadQR('${item.id}','${item.nama}')">
+                Download QR
+            </button>
+
+        `;
+
+        container.appendChild(card);
+
+        new QRCode(document.getElementById(`qr-${item.id}`),{
+
+            text:`${BASE_URL}/detail.html?id=${item.id}`,
+
+            width:200,
+
+            height:200,
+
+            correctLevel:QRCode.CorrectLevel.H
+
+        });
+
+    });
+
+});
+
+function downloadQR(id,nama){
+
+    const canvas=document.querySelector(`#qr-${id} canvas`);
+
+    const link=document.createElement("a");
+
+    link.download=nama+".png";
+
+    link.href=canvas.toDataURL();
+
+    link.click();
+
+}
+
+</script>
+
+</body>
+</html>

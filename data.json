@@ -1,0 +1,255 @@
+[
+  {
+    "id": "ficus-benjamina",
+    "nama": "Beringin Gajah",
+    "latin": "Ficus benjamina",
+    "kategori": "Pohon",
+    "gambar": "images/ficus-benjamina.jpg",
+    "deskripsi": "Beringin Gajah atau Weeping Fig merupakan tanaman peneduh yang sering dijadikan tanaman hias maupun penghijauan.",
+    "manfaat": "Sebagai tanaman peneduh, penghias taman, dan membantu meningkatkan kualitas udara."
+  },
+  {
+    "id": "cordyline-fruticosa",
+    "nama": "Andong",
+    "latin": "Cordyline fruticosa",
+    "kategori": "Hias",
+    "gambar": "images/cordyline-fruticosa.jpg",
+    "deskripsi": "Tanaman hias dengan daun berwarna merah tua hingga ungu yang banyak ditanam di pekarangan.",
+    "manfaat": "Mempercantik taman dan sering dimanfaatkan sebagai tanaman pagar."
+  },
+  {
+    "id": "dracaena-reflexa",
+    "nama": "Warak Ngendog",
+    "latin": "Dracaena reflexa var. angustifolia",
+    "kategori": "Hias",
+    "gambar": "images/dracaena-reflexa.jpg",
+    "deskripsi": "Tanaman hias berdaun ramping dengan warna hijau kekuningan yang banyak digunakan sebagai penghias taman.",
+    "manfaat": "Sebagai tanaman hias dan membantu memperindah lingkungan."
+  },
+  {
+    "id": "caladium-bicolor",
+    "nama": "Keladi Hias",
+    "latin": "Caladium bicolor",
+    "kategori": "Hias",
+    "gambar": "images/caladium-bicolor.jpg",
+    "deskripsi": "Tanaman hias dengan daun berbentuk hati dan corak berwarna mencolok.",
+    "manfaat": "Digunakan sebagai tanaman hias untuk mempercantik taman."
+  },
+  {
+    "id": "peace-lily",
+    "nama": "Peace Lily",
+    "latin": "Spathiphyllum wallisii",
+    "kategori": "Hias",
+    "gambar": "images/peace-lily.jpg",
+    "deskripsi": "Tanaman hias berdaun hijau lebar dengan bunga putih yang elegan.",
+    "manfaat": "Sebagai tanaman hias dan membantu menyaring polutan udara di dalam ruangan."
+  },
+  {
+    "id": "palem-kipas",
+    "nama": "Palem Kipas",
+    "latin": "Chamaedorea elegans",
+    "kategori": "Hias",
+    "gambar": "images/palem-kipas.jpg",
+    "deskripsi": "Palem berukuran kecil yang banyak digunakan sebagai tanaman hias indoor maupun outdoor.",
+    "manfaat": "Mempercantik ruangan dan taman."
+  },
+  {
+    "id": "aglaonema",
+    "nama": "Aglaonema",
+    "latin": "Aglaonema sp.",
+    "kategori": "Hias",
+    "gambar": "images/aglaonema.jpg",
+    "deskripsi": "Tanaman hias populer dengan daun bercorak hijau dan putih yang menarik.",
+    "manfaat": "Sebagai tanaman hias dan membantu meningkatkan estetika ruangan."
+  },
+  {
+    "id": "cryptanthus-zonatus",
+    "nama": "Cryptanthus",
+    "latin": "Cryptanthus zonatus",
+    "kategori": "Hias",
+    "gambar": "images/cryptanthus-zonatus.jpg",
+    "deskripsi": "Tanaman hias berdaun bergaris putih yang tumbuh membentuk roset.",
+    "manfaat": "Digunakan sebagai tanaman hias karena bentuk dan corak daunnya."
+  },
+  {
+    "id": "palem-merah",
+    "nama": "Palem Merah",
+    "latin": "Cyrtostachys renda",
+    "kategori": "Hias",
+    "gambar": "images/palem-merah.jpg",
+    "deskripsi": "Palem hias dengan batang berwarna merah cerah yang menjadi ciri khasnya.",
+    "manfaat": "Sebagai tanaman penghias taman dan lanskap."
+  },
+  {
+    "id": "jahe",
+    "nama": "Jahe",
+    "latin": "Zingiber officinale",
+    "kategori": "Rempah",
+    "gambar": "images/jahe.jpg",
+    "deskripsi": "Tanaman rimpang yang banyak digunakan sebagai bumbu masakan dan obat tradisional.",
+    "manfaat": "Membantu menghangatkan tubuh, meredakan mual, dan meningkatkan daya tahan tubuh."
+  },
+  {
+    "id": "kunyit",
+    "nama": "Kunyit",
+    "latin": "Curcuma longa",
+    "kategori": "Rempah",
+    "gambar": "images/kunyit.jpg",
+    "deskripsi": "Tanaman rimpang berwarna kuning yang banyak dimanfaatkan sebagai rempah dan bahan obat.",
+    "manfaat": "Mengandung kurkumin yang bersifat antioksidan dan antiinflamasi."
+  },
+  {
+    "id": "kumis-kucing",
+    "nama": "Kumis Kucing",
+    "latin": "Orthosiphon aristatus",
+    "kategori": "Obat",
+    "gambar": "images/kumis-kucing.jpg",
+    "deskripsi": "Tanaman obat yang dikenal memiliki bunga menyerupai kumis kucing.",
+    "manfaat": "Sering dimanfaatkan untuk membantu menjaga kesehatan saluran kemih dan ginjal."
+  },
+  {
+    "id": "lidah-buaya",
+    "nama": "Lidah Buaya",
+    "latin": "Aloe vera",
+    "kategori": "Obat",
+    "gambar": "images/lidah-buaya.jpg",
+    "deskripsi": "Tanaman sukulen yang memiliki daun tebal berisi gel.",
+    "manfaat": "Dimanfaatkan untuk perawatan kulit, rambut, dan kesehatan pencernaan."
+  },
+  {
+    "id": "kencur",
+    "nama": "Kencur",
+    "latin": "Kaempferia galanga",
+    "kategori": "Rempah",
+    "gambar": "images/kencur.jpg",
+    "deskripsi": "Tanaman rimpang yang sering digunakan sebagai bumbu masakan dan jamu tradisional.",
+    "manfaat": "Membantu meredakan batuk, masuk angin, dan meningkatkan nafsu makan."
+  },
+  {
+    "id": "kecombrang",
+    "nama": "Kecombrang",
+    "latin": "Etlingera elatior",
+    "kategori": "Rempah",
+    "gambar": "images/kecombrang.jpg",
+    "deskripsi": "Tanaman rempah dengan bunga yang sering dimanfaatkan sebagai bahan masakan.",
+    "manfaat": "Memberikan aroma khas pada masakan dan mengandung senyawa antioksidan."
+  },
+  {
+    "id": "lengkuas",
+    "nama": "Lengkuas",
+    "latin": "Alpinia galanga",
+    "kategori": "Rempah",
+    "gambar": "images/lengkuas.jpg",
+    "deskripsi": "Tanaman rimpang yang umum digunakan sebagai bumbu masakan Indonesia.",
+    "manfaat": "Digunakan sebagai bumbu masakan dan bahan obat tradisional."
+  },
+  {
+    "id": "daun-pandan",
+    "nama": "Daun Pandan",
+    "latin": "Pandanus amaryllifolius",
+    "kategori": "Rempah",
+    "gambar": "images/daun-pandan.jpg",
+    "deskripsi": "Tanaman berdaun panjang yang memiliki aroma harum khas.",
+    "manfaat": "Digunakan sebagai pewangi alami pada berbagai makanan dan minuman."
+  },
+  {
+    "id": "song-of-india",
+    "nama": "Song of India",
+    "latin": "Dracaena reflexa var. angustifolia",
+    "kategori": "Hias",
+    "gambar": "images/song_of_india.jpg",
+    "deskripsi": "Tanaman hias dengan daun ramping memanjang berwarna hijau yang memiliki tepi berwarna kuning kehijauan.",
+    "manfaat": "Cocok sebagai tanaman hias indoor dan membantu menyaring udara."
+  },
+  {
+    "id": "palem-serdang",
+    "nama": "Palem Serdang",
+    "latin": "Livistona rotundifolia",
+    "kategori": "Hias",
+    "gambar": "images/palem_serdang.jpg",
+    "deskripsi": "Tanaman jenis palem yang memiliki daun bundar berlipat-lipat menyerupai bentuk kipas lipat tradisional.",
+    "manfaat": "Digunakan sebagai tanaman hias lanskap yang memberikan kesan tropis elegan."
+  },
+  {
+    "id": "serai",
+    "nama": "Serai (Sereh)",
+    "latin": "Cymbopogon citratus",
+    "kategori": "Rempah",
+    "gambar": "images/serai.jpg",
+    "deskripsi": "Tanaman sejenis rumput-rumputan tinggi yang batangnya memiliki aroma sitrus lemon yang kuat.",
+    "manfaat": "Bumbu masakan esensial dan bahan minuman herbal yang menghangatkan tubuh."
+  },
+  {
+    "id": "kelor",
+    "nama": "Kelor",
+    "latin": "Moringa oleifera",
+    "kategori": "Pohon",
+    "gambar": "images/kelor.jpg",
+    "deskripsi": "Tanaman pohon dengan ukuran daun kecil-kecil yang tumbuh majemuk, sangat mudah tumbuh di iklim tropis.",
+    "manfaat": "Daunnya dikonsumsi sebagai sayuran yang dijuluki 'superfood' karena kandungan gizi dan antioksidannya sangat tinggi."
+  },
+  {
+    "id": "bayam-merah",
+    "nama": "Bayam Merah",
+    "latin": "Amaranthus tricolor",
+    "kategori": "Sayur",
+    "gambar": "images/bayam_merah.jpg",
+    "deskripsi": "Tanaman sayuran dengan daun lebar yang memiliki pigmen berwarna merah keunguan.",
+    "manfaat": "Sayuran konsumsi yang sangat baik untuk mencegah anemia karena kaya akan zat besi."
+  },
+  {
+    "id": "acorus-calamus",
+    "nama": "Jeringau (Pandan Wangi Hutan)",
+    "latin": "Acorus calamus",
+    "kategori": "Obat",
+    "gambar": "images/acorus_calamus.jpg",
+    "deskripsi": "Tanaman rimpang semi-akuatik yang daunnya panjang mirip rumput tebal dan mengeluarkan aroma wangi.",
+    "manfaat": "Banyak digunakan dalam pengobatan tradisional dan dapat menjadi tanaman hias air."
+  },
+  {
+    "id": "cyperus-alternifolius",
+    "nama": "Tanaman Payung",
+    "latin": "Cyperus alternifolius",
+    "kategori": "Hias",
+    "gambar": "images/cyperus_alternifolius.jpg",
+    "deskripsi": "Tanaman air dengan batang hijau tegak yang ujungnya memiliki susunan daun menyebar seperti kerangka payung.",
+    "manfaat": "Sangat cocok ditanam sebagai tanaman penghias kolam ikan atau taman air."
+  },
+  {
+    "id": "alocasia-watsoniana",
+    "nama": "Keladi Tengkorak",
+    "latin": "Alocasia watsoniana",
+    "kategori": "Hias",
+    "gambar": "images/alocasia_watsoniana.jpg",
+    "deskripsi": "Tanaman hias berdaun lebar tebal dengan pola urat daun menonjol berwarna keputihan mirip tulang rusuk.",
+    "manfaat": "Menjadi koleksi eksotis yang memberi kesan tegas pada sudut ruangan atau taman."
+  },
+  {
+    "id": "homalomena-rubescens",
+    "nama": "Homalomena",
+    "latin": "Homalomena rubescens",
+    "kategori": "Hias",
+    "gambar": "images/homalomena_rubescens.jpg",
+    "deskripsi": "Tanaman berdaun hijau lebar berbentuk hati dengan tangkai daun yang berwarna kemerahan.",
+    "manfaat": "Menambah asri ruangan dengan karakternya yang menyukai kelembapan dan naungan."
+  },
+  {
+    "id": "alocasia-micholitziana",
+    "nama": "Alocasia Green Velvet",
+    "latin": "Alocasia micholitziana",
+    "kategori": "Hias",
+    "gambar": "images/alocasia_micholitziana.jpg",
+    "deskripsi": "Tanaman keladi eksotis dengan permukaan daun bertekstur seperti beludru hijau tua dan urat daun putih menyala.",
+    "manfaat": "Tanaman hias pot premium untuk mempercantik dan memberi kesan mewah pada ruangan."
+  },
+  {
+    "id": "sansevieria",
+    "nama": "Lidah Mertua (Sansevieria)",
+    "latin": "Sansevieria sp.",
+    "kategori": "Hias",
+    "gambar": "images/sansevieria.jpg",
+    "deskripsi": "Tanaman sukulen tegak dengan daun kaku meruncing ke atas, memiliki corak belang-belang hijau dan kuning atau putih.",
+    "manfaat": "Menyerap racun udara dan memproduksi oksigen secara efisien, bahkan di malam hari."
+  }
+
+]
