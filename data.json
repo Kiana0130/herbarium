@@ -192,7 +192,7 @@
     "id": "bayam-merah",
     "nama": "Bayam Merah",
     "latin": "Amaranthus tricolor",
-    "kategori": "Sayur",
+    "kategori": "Obat",
     "gambar": "images/bayam_merah.jpg",
     "deskripsi": "Tanaman sayuran dengan daun lebar yang memiliki pigmen berwarna merah keunguan.",
     "manfaat": "Sayuran konsumsi yang sangat baik untuk mencegah anemia karena kaya akan zat besi."
@@ -322,5 +322,50 @@
     "gambar": "images/citrus-sp.jpg",
     "deskripsi": "Tanaman buah berdaun hijau mengkilap dengan aroma khas sitrus dan duri kecil di ketiak daun.",
     "manfaat": "Biasa ditanam sebagai tanaman buah pekarangan (tabulampot) atau dimanfaatkan daun/buahnya."
+  },
+  {
+  "id": "cabai-rawit",
+  "nama": "Cabai Rawit",
+  "latin": "Capsicum frutescens",
+  "kategori": "Rempah",
+  "gambar": "images/cabai-rawit.jpg",
+  "deskripsi": "Tanaman perdu dengan buah kecil pedas yang umum dijadikan bumbu dapur dan penambah rasa pedas pada makanan.",
+  "manfaat": "Sebagai bahan bumbu dapur, kaya akan vitamin C dan kapsaicin yang dapat meningkatkan metabolisme."
+  },
+  {
+  "id": "kiambang",
+  "nama": "Kiambang (Apu-apu)",
+  "latin": "Pistia stratiotes",
+  "kategori": "Hias",
+  "gambar": "images/kiambang.jpg",
+  "deskripsi": "Tanaman air mengapung berdaun hijau muda lembut berbulu halus yang membentuk roset mirip kelopak bunga.",
+  "manfaat": "Sebagai tanaman hias kolam, penyerap polutan air, serta tempat berlindung buraya ikan."
+  },
+  {
+  "id": "pepaya",
+  "nama": "Pepaya",
+  "latin": "Cnidoscolus aconitifolius",
+  "kategori": "Obat",
+  "gambar": "images/pepaya.jpg",
+  "deskripsi": "Tanaman perdu berdaun menjari mirip daun pepaya yang sering ditanam sebagai tanaman pagar atau obat herbal.",
+  "manfaat": "Kaya akan zat besi dan vitamin, sering dimanfaatkan untuk membantu menambah darah dan menjaga daya tahan tubuh."
+  },
+  {
+  "id": "lidah-mertua-ungu",
+  "nama": "Lidah Mertua Ungu",
+  "latin": "Tradescantia spathacea",
+  "kategori": "Hias",
+  "gambar": "images/lidah-mertua-ungu.jpg",
+  "deskripsi": "Tanaman hias berdaun pedang dengan warna hijau di bagian atas dan ungu gelap di bagian bawahnya.",
+  "manfaat": "Sebagai tanaman hias penutup tanah (groundcover) dan membantu meredakan batuk dalam pengobatan tradisional."
+  },
+  {
+  "id": "lamtoro",
+  "nama": "Lamtoro (Petai Cina)",
+  "latin": "Leucaena leucocephala",
+  "kategori": "Pohon",
+  "gambar": "images/lamtoro.jpg",
+  "deskripsi": "Pohon peneduh berdaun majemuk kecil-kecil yang menghasilkan buah polong berisi biji-biji kecil.",
+  "manfaat": "Pohon peneduh, penyubur tanah (penambat nitrogen), dan bijinya dimanfaatkan dalam kuliner serta obat herbal."
   }
 ]
