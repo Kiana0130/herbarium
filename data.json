@@ -250,6 +250,77 @@
     "gambar": "images/sansevieria.jpg",
     "deskripsi": "Tanaman sukulen tegak dengan daun kaku meruncing ke atas, memiliki corak belang-belang hijau dan kuning atau putih.",
     "manfaat": "Menyerap racun udara dan memproduksi oksigen secara efisien, bahkan di malam hari."
+  },
+  {
+    "id": "dragon-fruit",
+    "nama": "Buah Naga (Dragon Fruit)",
+    "latin": "Hylocereus polyrhizus.",
+    "kategori": "Hias",
+    "gambar": "images/dragon_fruit.jpg",
+    "deskripsi": "Tanaman tropis dengan buah berbentuk oval dan daging berwarna merah dengan biji kecil.",
+    "manfaat": "Kaya akan antioksidan dan vitamin C, baik untuk kesehatan jantung dan sistem kekebalan tubuh."
+  },
+  {
+    "id": "anthurium-crystallinum",
+    "nama": "Kuping Gajah",
+    "latin": "Anthurium crystallinum",
+    "kategori": "Hias",
+    "gambar": "images/anthurium-crystallinum.jpg",
+    "deskripsi": "Tanaman hias berdaun lebar berbentuk hati/perisai dengan urat daun berwarna putih menyala yang menonjol.",
+    "manfaat": "Sebagai tanaman hias daun eksotis untuk mempercantik area indoor maupun teras."
+  },
+  {
+    "id": "chrysothemis-pulchella",
+    "nama": "Bunga Sunset (Copper Leaf)",
+    "latin": "Chrysothemis pulchella",
+    "kategori": "Hias",
+    "gambar": "images/chrysothemis-pulchella.jpg",
+    "deskripsi": "Tanaman hias terna dengan daun bertekstur hijau gelap keperakan dan bunga kecil berwarna merah-oranye terang.",
+    "manfaat": "Memperindah taman atau pot gantung dengan warna bunganya yang kontras."
+  },
+  {
+    "id": "stromanthe-thalia",
+    "nama": "Calathea Triostar",
+    "latin": "Stromanthe thalia",
+    "kategori": "Hias",
+    "gambar": "images/stromanthe-thalia.jpg",
+    "deskripsi": "Tanaman hias dengan daun memanjang bercorak kombinasi krem, hijau, dan permukaan bawah berwarna merah keunguan.",
+    "manfaat": "Tanaman hias indoor yang memberikan aksen warna tropis yang tegas."
+  },
+  {
+    "id": "syzygium-myrtifolium",
+    "nama": "Pucuk Merah",
+    "latin": "Syzygium myrtifolium",
+    "kategori": "Pohon",
+    "gambar": "images/syzygium-myrtifolium.jpg",
+    "deskripsi": "Tanaman perdu/pohon kecil yang daun mudanya berwarna merah cerah di bagian ujung tunas.",
+    "manfaat": "Sering digunakan sebagai tanaman pagar hidup, pembatas jalan, dan pembentuk lanskap taman."
+  },
+  {
+    "id": "polyalthia-longifolia",
+    "nama": "Glodokan Tiang",
+    "latin": "Polyalthia longifolia",
+    "kategori": "Pohon",
+    "gambar": "images/polyalthia-longifolia.jpg",
+    "deskripsi": "Pohon pelindung tegak menjulang berbentuk piramida dengan daun memanjang bergelombang.",
+    "manfaat": "Berfungsi sebagai pohon peneduh, peredam kebisingan, dan penyaring debu di pinggir jalan atau pagar."
+  },
+  {
+    "id": "zamioculcas-zamiifolia",
+    "nama": "Pohon Dolar (ZZ Plant)",
+    "latin": "Zamioculcas zamiifolia",
+    "kategori": "Hias",
+    "gambar": "images/zamioculcas-zamiifolia.jpg",
+    "deskripsi": "Tanaman hias dengan daun tebal, tegar, mengkilap, dan tersusun simetris berpasangan pada batangnya.",
+    "manfaat": "Tanaman hias indoor yang sangat tahan dalam ruangan minim cahaya dan membantu menyaring udara."
+  },
+  {
+    "id": "citrus-sp",
+    "nama": "Pohon Jeruk",
+    "latin": "Citrus sp.",
+    "kategori": "Pohon",
+    "gambar": "images/citrus-sp.jpg",
+    "deskripsi": "Tanaman buah berdaun hijau mengkilap dengan aroma khas sitrus dan duri kecil di ketiak daun.",
+    "manfaat": "Biasa ditanam sebagai tanaman buah pekarangan (tabulampot) atau dimanfaatkan daun/buahnya."
   }
-
 ]
